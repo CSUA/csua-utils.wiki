@@ -1,3 +1,5 @@
 Welcome to the csua-utils wiki!
 
-This wiki should contain documentation on how to access and maintain various CSUA services.
+For users, this will introduce you to how to access and use our public-facing services.
+
+For root staff, this will document how to maintain and set up these services.
