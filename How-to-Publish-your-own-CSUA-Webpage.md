@@ -13,5 +13,5 @@ TODO: finish this
 - vim index.html  *-you can edit your website in this file*
 - chmod +x ~  *-grants execute privileges to the server*
 
-**Your website is now up and running! Visit CSUA.org/~_____ (fill with your username) to see your new page!
+**Your website is now up and running! Visit CSUA.org/~_____ (fill with your username) to see your new page!**
 
