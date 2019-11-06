@@ -1,4 +1,4 @@
-Prerequisite: [How to Log into Soda]()
+Prerequisite: [How to Log into Soda](https://github.com/CSUA/csua-utils/wiki/How-to-Log-in-to-Soda)
 
 Once you have made a CSUA account, you can publish a CSUA webpage.
 
