@@ -11,7 +11,7 @@ TODO: finish this
 - mkdir public_html  *-makes a new directory*
 - cd public_html  *-moves to the new directory*
 - vim index.html  *-you can edit your website in this file*
-- chmod +x ~  *-grants executive privileges to the server???*
+- chmod +x ~  *-grants execute privileges to the server*
 
 **Your website is now up and running! Visit CSUA.org/~_____ (fill with your username) to see your new page!
 
