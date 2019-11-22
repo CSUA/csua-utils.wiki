@@ -33,3 +33,7 @@ Here is the [current nginx configuration for Mailman][nginx-mail].
 [nginx-mail]: https://github.com/CSUA/services-nginx/blob/master/sites-available/mail.csua.berkeley.edu
 
 TODO: Link to nginx/postfix pages once they are up.
+
+## Mailman Commands
+
+Fix the https url: `withlist -l -r fix_url jobs`
