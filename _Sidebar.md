@@ -9,7 +9,7 @@
     * [Nginx](Nginx)
     * CSUA-backend
     * certbot
-  * LDAP
+  * [LDAP](LDAP)
   * DNS
   * NFS
 * [Latte](Latte)
