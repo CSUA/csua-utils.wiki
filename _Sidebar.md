@@ -1,7 +1,7 @@
 * Soda
   * [SSH](How-to-Log-in-to-Soda)
   * [public_html](How-to-Publish-your-own-CSUA-Webpage)
-* Tap/Services
+* [Tap/Services](Tap-overview)
   * Email
     * [Mailman](Mailman)
     * Postfix, spamd
