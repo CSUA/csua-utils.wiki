@@ -13,8 +13,8 @@
   * LDAP
   * DNS
   * NFS
-* Latte
-  * User guide
+* [Latte](Latte)
+  * [User guide](How-to-Use-Latte)
 * Third-Party
   * Github
   * Trello
