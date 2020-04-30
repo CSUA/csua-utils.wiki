@@ -8,7 +8,6 @@
   * Web
     * Nginx
     * CSUA-backend
-  * TLS
     * certbot
   * LDAP
   * DNS
