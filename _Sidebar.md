@@ -6,7 +6,7 @@
     * [Mailman](Mailman)
     * Postfix, spamd
   * Web
-    * Nginx
+    * [Nginx](Nginx)
     * CSUA-backend
     * certbot
   * LDAP
