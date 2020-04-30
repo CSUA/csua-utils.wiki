@@ -19,4 +19,4 @@
   * Trello
   * Google Drive
   * Slack
-  * Discord
+  * [Discord](Discord)
