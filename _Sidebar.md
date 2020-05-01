@@ -10,7 +10,7 @@
     * CSUA-backend
     * certbot
   * [LDAP](LDAP)
-  * DNS
+  * [DNS](DNS)
   * NFS
 * [Latte](Latte)
   * [User guide](How-to-Use-Latte)
