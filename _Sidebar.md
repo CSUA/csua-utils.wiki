@@ -12,6 +12,7 @@
   * [LDAP](LDAP)
   * [DNS](DNS)
   * NFS
+  * [PAM](PAM)
 * [Latte](Latte)
   * [User guide](How-to-Use-Latte)
 * Third-Party
