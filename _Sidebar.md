@@ -21,3 +21,4 @@
   * Google Drive
   * Slack
   * [Discord](Discord)
+* [Backups](Backups)
