@@ -6,8 +6,8 @@ Notably, it serves `*.csua.berkeley.edu`. `soda.berkeley.edu` is a `CNAME` entry
 
 Additionally, we are assigned IP addresses based on our MAC and ethernet ports (assigned and managed by ESG). As of April 2020, we have 4 assigned ports/IPs for the following machines: `soda`, `tap`, `minifridge`, and `latte`.
 
-It has configuration stored in `/etc/bind9`. The configuration files are also located in https://github.com/CSUA/services-bind9 (root staff only for now).
+It has configuration stored in `/etc/bind/`. The configuration files are also located in https://github.com/CSUA/services-bind9 (root staff only).
 
 ## DNS utils
 
-* Use `dig` to debug DNS.
+* Use `dig` to debug DNS queries.
