@@ -13,6 +13,7 @@
   * [DNS](DNS)
   * NFS
   * [PAM](PAM)
+* [Minifridge](Minifridge)
 * [Latte](Latte)
   * [User guide](How-to-Use-Latte)
 * Third-Party
@@ -21,4 +22,3 @@
   * Google Drive
   * Slack
   * [Discord](Discord)
-* [Backups](Backups)
