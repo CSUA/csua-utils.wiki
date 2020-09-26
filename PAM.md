@@ -2,11 +2,13 @@
 
 https://linux.die.net/man/8/pam
 
+https://wiki.archlinux.org/index.php/LDAP_authentication
+
 tap and soda use PAM to authenticate users with LDAP.
 
 TODO: write about LDAP + PAM https://wiki.debian.org/LDAP/PAM
 
-### `tap:/etc/security/access.conf`
+## `tap:/etc/security/access.conf`
 
 On tap, the `access.conf` is used to prevent anyone besides root staff from logging in.
 
