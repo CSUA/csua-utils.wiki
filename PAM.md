@@ -16,6 +16,6 @@ On tap, the `access.conf` is used to prevent anyone besides root staff from logg
 
 ## NSS/NSCD
 
-`/etc/nsswitch.conf` contains configuration for where to look for names for passwd, group, and shadow. This is usually cached by nscd so sometimes you may have to flush the cache using
+`/etc/nsswitch.conf` contains configuration for where to look for names for passwd, group, and shadow. This is cached by nscd so you may have to flush the cache using
 
     nscd --invalidate=group
