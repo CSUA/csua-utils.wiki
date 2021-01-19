@@ -11,7 +11,7 @@
     * certbot
   * [LDAP](LDAP)
   * [DNS](DNS)
-  * NFS
+  * [NFS](NFS)
   * [PAM](PAM)
 * [Minifridge](Minifridge)
 * [Latte](Latte)
