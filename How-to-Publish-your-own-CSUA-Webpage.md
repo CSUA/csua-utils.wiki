@@ -35,3 +35,5 @@ Using other web servers are possible, as long as they support communicating over
 
 [socket]: https://unix.stackexchange.com/a/193665
 [example]: https://gist.github.com/robertquitt/10092bbac83700e0c18a9ee78074773f
+
+Additionally, TCP ports 8000-8999 are open for use, available like `soda.csua.berkeley.edu:8xxx`.
