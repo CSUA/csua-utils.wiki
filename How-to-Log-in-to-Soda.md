@@ -7,7 +7,7 @@ Type `ssh <username>@soda.berkeley.edu` and enter your password.
 # How to set up ssh keys on soda
 
 ```sh
-$ # Creating an ssh key pair
+$ # Creating an ssh key pair. You can do this locally or on soda.
 $ ssh-keygen -t rsa -b 4096
 $ # Copying the public key to soda
 $ ssh-copy-id $CSUA_USERNAME@soda.berkeley.edu
