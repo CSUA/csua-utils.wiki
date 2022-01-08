@@ -41,7 +41,7 @@ A list of some of the services running on `tap`:
 * nfsd
   * Serves nfs to `tap` and `soda`
   * Serves `/nfs/homes/` to `/home/` and `/nfs/mail` to `/var/mail`
-  * The nfs overhead + VM overhead can lead to reduced disk i/o
+  * The nfs overhead + VM overhead can lead to reduced disk i/o [but has since been fixed](https://github.com/CSUA/csua-utils/wiki/Minifridge#virtio-network-device-fix)
 
 [nginx-config]: https://github.com/CSUA/services-nginx
 [csua-backend]: https://github.com/CSUA/csua-backend
