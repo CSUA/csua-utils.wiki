@@ -4,4 +4,17 @@ Simply use an ssh client. Recommended for Windows: Git bash with MinTTY. On OSX 
 
 Type `ssh <username>@soda.berkeley.edu` and enter your password.
 
-TODO: explain SSH keys (for tap)
+# How to set up ssh keys on soda
+
+```sh
+$ # Creating an ssh key pair
+$ ssh-keygen -t rsa -b 4096
+$ # Copying the public key to soda
+$ ssh-copy-id $CSUA_USERNAME@soda.berkeley.edu
+```
+
+## (root) How to log into tap
+
+tap only supports login via ssh keys, and only allows members of root to login.
+
+By running the above `ssh-copy-id`, you have copied your public keys onto soda in your home directory. Your home directory on tap is synchronized with your home directory on soda, so you will now be able to log in to tap with your ssh private key.
