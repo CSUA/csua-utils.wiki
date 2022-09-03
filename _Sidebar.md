@@ -1,3 +1,4 @@
+* [Cheat sheet](cheat-sheet)
 * Soda
   * [SSH](How-to-Log-in-to-Soda)
   * [public_html](How-to-Publish-your-own-CSUA-Webpage)
