@@ -2,20 +2,36 @@ LDAP stands for lightweight directory access protocol. CSUA uses this protocol t
 
 Tap uses an LDAP server called `slapd` (standalone LDAP daemon) to serve incoming LDAP requests. It operates in TLS mode on port 636. `ldap.csua.berkeley.edu` is a `CNAME` record that points to `tap`
 
-## Queries
+## Interfacing with LDAP
+
+### `ldapvi`
+
+`ldapvi` is the primary command line interface to our LDAP database. It's used to make modifications to the existing LDAP entries such as groups and users. Basically, it performs an LDAP search, writes the results into a temporary buffer, and allows you to make edits using vi.
+
+**Using `ldapvi`**
+
+1. On soda or tap, use `ldapvi -D "(uid=$USER)"`. You must include the `-D "(uid=$USER)"` part to bind (authenticate) as yourself.
+2. Enter your password
+3. Make changes to the ldap database via vim
+4. Exit vim with `:wq`
+5. Confirm changes with `y`
 
 ### ldapsearch
+
+`ldapsearch` is another command-line interface to LDAP. It is lower-level than ldapvi, and you usually won't need to use it.
 
 Using `ldapsearch` on the command line, binding as `robertq` (`-D`), using simple authentication (`-x`), prompting for bind password (`-W`) and searching for entries with the attribute `memberUid` exactly `robertq`.
 ```
 ldapsearch -D "uid=robertq,ou=People,dc=csua,dc=berkeley,dc=edu" -x -W "(memberUid=robertq)"
 ```
 
-### Python ldap3
+### www.csua.berkeley.edu LDAP utilities
 
-See https://github.com/CSUA/csua-backend/blob/master/apps/ldap/utils.py for examples of usage
+We have many helper python functions for interacting with LDAP in our Django codebase. See https://github.com/CSUA/csua-backend/blob/master/apps/ldap/utils.py for examples. We use LDAP in Django to authenticate users and check group membership, among other things.
 
-## Details
+PB and root can go to https://www.csua.berkeley.edu/ldap/admin/ to edit LDAP group membership via a web interface.
+
+## Database Details
 
 The earliest entries in the LDAP database are dated April 23, 2007. It's likely that these entries were imported.
 
@@ -25,7 +41,7 @@ The `posixAccount` objectClass has an additional optional attribute, `sid`. As o
 
 The `posixGroup` objectClass seems to be unchanged. It has a list of `memberUid`s
 
-### Changing LDAP Schema/Configs
+## Changing LDAP Schema/Configs
 
 The database schema and configuration is located in `/etc/ldap/`. To make changes to the config or schema, you have to use LDIF files with ldapmodify.
 
