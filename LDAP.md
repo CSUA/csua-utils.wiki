@@ -10,7 +10,7 @@ Tap uses an LDAP server called `slapd` (standalone LDAP daemon) to serve incomin
 
 **Using `ldapvi`**
 
-1. On soda or tap, use `ldapvi -D "(uid=$USER)"`. You must include the `-D "(uid=$USER)"` part to bind (authenticate) as yourself.
+1. On `soda` or `tap`, use `ldapvi -D "(uid=$USER)"`. You must include the `-D "(uid=$USER)"` part to bind (authenticate) as yourself.
 2. Enter your password
 3. Make changes to the ldap database via vim
 4. Exit vim with `:wq`
