@@ -25,6 +25,23 @@ Using `ldapsearch` on the command line, binding as `robertq` (`-D`), using simpl
 ldapsearch -D "uid=robertq,ou=People,dc=csua,dc=berkeley,dc=edu" -x -W "(memberUid=robertq)"
 ```
 
+You can also use `ldapsearch` for determining account age. The account age is stored as the attribute `createTimestamp`. You can get all "operational attributes" using the "+" attribute wildcard. E.g.
+
+```
+$ ldapsearch -LLL -x "(uid=robertq)" +
+dn: uid=robertq,ou=People,dc=csua,dc=berkeley,dc=edu
+structuralObjectClass: account
+entryUUID: c407411a-88f1-1036-8f73-7fbc1d677c0e
+creatorsName: uid=newuser,ou=People,dc=csua,dc=berkeley,dc=edu
+createTimestamp: 20170217001417Z
+entryCSN: 20190105234906.133084Z#000000#000#000000
+modifiersName: uid=robertq,ou=People,dc=csua,dc=berkeley,dc=edu
+modifyTimestamp: 20190105234906Z
+entryDN: uid=robertq,ou=People,dc=csua,dc=berkeley,dc=edu
+subschemaSubentry: cn=Subschema
+hasSubordinates: FALSE
+```
+
 ### www.csua.berkeley.edu LDAP utilities
 
 We have many helper python functions for interacting with LDAP in our Django codebase. See https://github.com/CSUA/csua-backend/blob/master/apps/ldap/utils.py for examples. We use LDAP in Django to authenticate users and check group membership, among other things.
