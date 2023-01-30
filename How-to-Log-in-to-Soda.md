@@ -2,10 +2,11 @@ Once you have your CSUA account, you can use these credentials to log into Soda,
 
 Simply use an ssh client. Recommended for Windows: Git bash with MinTTY. On OSX and other *nix operating systems, ssh is usually installed by default.
 
-Type `ssh <username>@soda.berkeley.edu` and enter your password.
+Type `ssh -i </path/to/key> <username>@soda.berkeley.edu`.
 
 # How to set up ssh keys on soda
 
+WARNING: the `ssh-copy-id` command will not work if you do not already have a key on Soda. Please send your public keys to VP of Tech at vp@csua.berkeley.edu or through our [Discord](https://csua.org/discord).
 ```sh
 $ # Creating an ssh key pair. You can do this locally or on soda.
 $ ssh-keygen -t rsa -b 4096
