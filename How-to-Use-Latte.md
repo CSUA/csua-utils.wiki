@@ -19,3 +19,4 @@ Host latte
         HostName latte.csua.berkeley.edu
         ProxyJump soda
 ```
+If you do not wish to `ProxyJump` by default, you may omit the `ProxyJump` line and use a command such as `ssh latte -J soda`.
