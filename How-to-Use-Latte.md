@@ -22,6 +22,9 @@ Host latte
 ```
 If you do not wish to `ProxyJump` by default, you may omit the `ProxyJump` line and use a command such as `ssh latte -J soda`.
 
+Note: Some users may prefer to use `dev.csua.berkeley.edu` for running Jupyter notebooks.
+We ask that you prefer using `latte` instead, as you will have access to GPU compute in your notebooks and will have better support for any issues that may arise.
+
 ## Using Latte
 Latte should provide all basic tools you will need for computing (i.e. Python3, CUDA, relevant libraries). 
 
