@@ -1,3 +1,4 @@
+## Connecting to Latte
 Latte is accessed via SSH. 
 You can access it by using an OpenSSH client to log into `$USERNAME@latte.csua.berkeley.edu`. 
 
@@ -20,3 +21,8 @@ Host latte
         ProxyJump soda
 ```
 If you do not wish to `ProxyJump` by default, you may omit the `ProxyJump` line and use a command such as `ssh latte -J soda`.
+
+## Using Latte
+Latte should provide all basic tools you will need for computing (i.e. Python3, CUDA, relevant libraries). 
+
+**PLEASE BE CONSCIOUS OF YOUR FELLOW USERS. CLEAN UP FILES AND KILL PROCESSES THAT ARE NOT IN USE.**
